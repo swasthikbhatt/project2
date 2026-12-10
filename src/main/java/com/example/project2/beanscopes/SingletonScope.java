@@ -10,6 +10,13 @@ import org.springframework.stereotype.Component;
 @Scope(ConfigurableBeanFactory.SCOPE_SINGLETON)
 public class SingletonScope
 {
+    static int counter = 0;
+
     String name;
     int age;
+
+    public  SingletonScope()
+    {
+        System.out.println("SingletonScope Bean Created in constructor -> " + ++counter + " : " + this.hashCode());
+    }
 }
