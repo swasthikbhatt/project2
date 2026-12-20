@@ -82,7 +82,6 @@ public class SessionScopeController
         System.out.println("SessionScopeController object hashcode = " + this.hashCode() + " SingletonScope object hashcode = " + singletonScope.hashCode());
     }
 
-
     /* when we hit for the first time: http://localhost:8081/fetchUser, HttpSession gets created
        SessionScopeController object will get created.
        Check dependency i.e SingletonScope, SingletonScope already got created during application startup, so that gets injected.
